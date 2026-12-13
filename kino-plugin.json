@@ -3,7 +3,7 @@
   "name": "MovieBox TV",
   "version": "0.5.0",
   "apiVersion": 4,
-  "icon": "MiBox.png",
+  "icon": "Mibox.png",
   "entry": "plugin.js",
   "description": "Películas, series y animación de MovieBox TV, con textos en español.",
   "hosts": [
