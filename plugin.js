@@ -69,7 +69,7 @@ function clientInfo(s) {
     package_name: PKG, version_name: "1.1.11.0915", version_code: 50040017,
     os: "android", os_version: "12", install_ch: "google-play", device_id: s.did,
     install_store: "gp", gaid: s.gaid, brand: "samsung", model: "SM-G970U1",
-    system_language: "es", net: "NETWORK_WIFI", timezone: "America/Matamoros",
+    system_language: "es", net: "NETWORK_WIFI", timezone: "America/Mexico_City",
     sp_code: "334030", "X-Play-Mode": "stream", "X-Idle-Data": "1",
     "X-Family-Mode": "0", country_iso_code: "MX"
   });
