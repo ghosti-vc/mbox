@@ -1,7 +1,7 @@
 {
   "id": "movieboxtv",
   "name": "MiBox",
-  "version": "0.5.1",
+  "version": "1.5.1",
   "apiVersion": 4,
   "icon": "Mibox.png",
   "entry": "plugin.js",
